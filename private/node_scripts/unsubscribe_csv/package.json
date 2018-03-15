@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "node unsubscribe.js"
+    "start": "node init && node unsubscribe.js"
   },
   "dependencies": {
     "commander": "^2.9.0",
